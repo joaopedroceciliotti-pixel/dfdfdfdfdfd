@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "dreadhollow:block/ritual_candle_off"
+    },
+    "lit=true": {
+      "model": "dreadhollow:block/ritual_candle_on"
+    }
+  }
+}

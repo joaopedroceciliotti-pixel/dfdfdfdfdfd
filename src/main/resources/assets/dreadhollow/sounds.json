@@ -1,0 +1,70 @@
+{
+  "whisper": {
+    "subtitle": "subtitles.dreadhollow.whisper",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.listening",
+        "type": "event",
+        "volume": 0.8,
+        "pitch": 0.7
+      },
+      {
+        "name": "minecraft:ambient.soul_sand_valley.mood",
+        "type": "event",
+        "pitch": 0.6
+      }
+    ]
+  },
+  "stalker_ambient": {
+    "subtitle": "subtitles.dreadhollow.stalker_ambient",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.nearby_close",
+        "type": "event",
+        "pitch": 0.65,
+        "volume": 0.9
+      }
+    ]
+  },
+  "stalker_hurt": {
+    "subtitle": "subtitles.dreadhollow.stalker_hurt",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.hurt",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "stalker_death": {
+    "subtitle": "subtitles.dreadhollow.stalker_death",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.death",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "jumpscare": {
+    "subtitle": "subtitles.dreadhollow.jumpscare",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ghast.scream",
+        "type": "event",
+        "pitch": 0.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "watcher_vanish": {
+    "subtitle": "subtitles.dreadhollow.watcher_vanish",
+    "sounds": [
+      {
+        "name": "minecraft:entity.enderman.teleport",
+        "type": "event",
+        "pitch": 0.4
+      }
+    ]
+  }
+}
